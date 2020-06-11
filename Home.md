@@ -1,8 +1,9 @@
 # Titulo del proyecto
 Mi barrio
 ## Integrantes del equipo
-Willdert Andrés Vélez Aguirre
 <ul>
+<li>Willdert Andrés Vélez Aguirre
+
 <li>Mateo Arias Muñoz
 <li>Daniel Santiago Niño Agudelo
 </ul>
