@@ -17,15 +17,15 @@ En la actualidad existe una gran falta de información acerca de los eventos que
 
 
 ## Identificacion de los interesados 
-
-### Habitantes del barrio florencia
+<ul>
+ <li>Habitantes del barrio florencia
 
  Usuario interesado en obtener información acerca de los eventos
 
-### Directivos de la acción comunal
+<li>Directivos de la acción comunal
 
 Cliente a quien le interesa proporcionar de una manera efectiva la información de sus próximos eventos
-
+<ul>
 
 
 ##  Descripción de visión del producto
