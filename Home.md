@@ -1,5 +1,5 @@
 # Titulo del proyecto
-Mi barrio
+# Mi barrio
 ## Integrantes del equipo
 <ul>
 <li>Willdert Andrés Vélez Aguirre
@@ -32,6 +32,7 @@ Cliente a quien le interesa proporcionar de una manera efectiva la información 
 
 Es un producto dirigido a los habitantes del barrio florencia que desean  [obtener información acerca de los diferentes eventos que se dan por su localidad] se llama [Mi barrio] y es un aplicativo móvil que permitirá buscar y obtener información acerca de los eventos que se dieron o se darán en un futuro en el barrio florencia, a diferencia de tener que estar buscando personas que nos brinden información acerca de dichos eventos, nuestro producto le permite a sus usuarios obtener información de forma muy sencilla y rápida, ahorrando tiempo y esfuerzo.
 
+## Validacion con usuarios
 
 
 
