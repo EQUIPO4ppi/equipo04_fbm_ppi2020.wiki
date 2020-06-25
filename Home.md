@@ -17,15 +17,7 @@ En la actualidad existe una gran falta de información acerca de los eventos que
 
 
 ## Identificación y descripción de los interesados 
-<ul>
- <li>Habitantes del barrio florencia
-
- Usuario interesado en obtener información acerca de los eventos
-
-<li>Directivos de la acción comunal
-
-Cliente a quien le interesa proporcionar de una manera efectiva la información de sus próximos eventos
-<ul>
+![identificacion de los interesados](https://github.com/EQUIPO4ppi/equipo04_fbm_ppi2020/blob/master/identificacionin.PNG)
 
 
 ##  Descripción de visión del producto
