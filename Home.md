@@ -19,6 +19,7 @@ En la actualidad existe una gran falta de información acerca de los eventos que
 ## Identificación y descripción de los interesados 
 ![identificacion de los interesados](https://github.com/EQUIPO4ppi/equipo04_fbm_ppi2020/blob/master/identificacionin.PNG)
 
+![descripcion de interesado](https://github.com/EQUIPO4ppi/equipo04_fbm_ppi2020/blob/master/descripcion1.PNG)
 
 ##  Descripción de visión del producto
 
