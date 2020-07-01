@@ -9,7 +9,7 @@
 </ul>
 
 ## Diagrama de espina de pescado
-![Diagrama espina de pescado](https://github.com/EQUIPO4ppi/equipo04_fbm_ppi2020/blob/master/diagrama%20de%20espina%20de%20pescado.png)
+![](https://github.com/EQUIPO4ppi/equipo04_fbm_ppi2020/blob/master/Diagramaespinade.png)
 
 ## Declaración de la situación del problema 
 En la actualidad existe una gran falta de información acerca de los eventos que se realizan en la comunidad del barrio Florencia. Esta falta de información yace en que los vecinos no cuentan con el tiempo suficiente para interactuar entre sí, y al momento de intentarlo, la falta de confianza genera o un ambiente de tensión o un desinterés para comunicar algo.Los eventos realizados en este sector puede beneficiar a una gran cantidad de personas, pero pese a que los organizadores y administradores de los eventos se encargan de informar a través de carteles  y de tú a tú, la información muchas veces no llega a recoger la magnitud de población que se necesita para mantener estable un evento o para satisfacer la intensión de los organizadores. La consecuencia de esto último, es el desaparecimiento de estos eventos en el barrio florencia, haciendo que las pocas personas que lo utilizaban y les causaba algún beneficio  lo pierdan y se vean afectadas. Otra consecuencia de esto es que los eventos culturales se van perdiendo cada vez más en el barrio florencia y  produce desculturización en la juventud de del barrio.
