@@ -26,11 +26,17 @@ En la actualidad existe una gran falta de información acerca de los eventos que
 ##  Descripción de visión del producto
 
 Es un producto dirigido a los habitantes del barrio florencia que desean  obtener información acerca de los diferentes eventos que se dan por su localidad se llama Mi barrio, y es un aplicativo móvil que permitirá buscar y obtener información acerca de los eventos que se dieron o se darán en un futuro en el barrio florencia, a diferencia de tener que estar buscando personas que nos brinden información acerca de dichos eventos, nuestro producto le permite a sus usuarios obtener información de forma muy sencilla y rápida, ahorrando tiempo y esfuerzo.
+
+
 ![](https://github.com/EQUIPO4ppi/equipo04_fbm_ppi2020/blob/master/visiondelproducot.PNG)
 
 ## Validación con usuarios
 ![](https://github.com/EQUIPO4ppi/equipo04_fbm_ppi2020/blob/master/IMG-20200722-WA0086.jpg)
 ![](https://github.com/EQUIPO4ppi/equipo04_fbm_ppi2020/blob/master/IMG-20200722-WA0087.jpg)
+
+
+## Historias de usuario
+![](https://github.com/EQUIPO4ppi/equipo04_fbm_ppi2020/blob/master/historia1.PNG)
 
 ##  Mapa de historia de usuarios
 ![](https://github.com/EQUIPO4ppi/equipo04_fbm_ppi2020/blob/master/mapah.PNG)
