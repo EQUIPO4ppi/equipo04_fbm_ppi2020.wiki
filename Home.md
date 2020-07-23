@@ -37,6 +37,7 @@ Es un producto dirigido a los habitantes del barrio florencia que desean  obtene
 
 ## Historias de usuario
 ![](https://github.com/EQUIPO4ppi/equipo04_fbm_ppi2020/blob/master/historia1.PNG)
+![](https://github.com/EQUIPO4ppi/equipo04_fbm_ppi2020/blob/master/historia2.PNG)
 
 ##  Mapa de historia de usuarios
 ![](https://github.com/EQUIPO4ppi/equipo04_fbm_ppi2020/blob/master/mapah.PNG)
