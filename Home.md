@@ -29,6 +29,8 @@ Es un producto dirigido a los habitantes del barrio florencia que desean  [obten
 ![](https://github.com/EQUIPO4ppi/equipo04_fbm_ppi2020/blob/master/visiondelproducot.PNG)
 
 ## Validación con usuarios
+![](https://github.com/EQUIPO4ppi/equipo04_fbm_ppi2020/blob/master/Validaci%C3%B3n11.jpg)
+![](https://github.com/EQUIPO4ppi/equipo04_fbm_ppi2020/blob/master/IMG-20200722-WA0083.jpg)
 
 
 ##  Mapa de historia de usuarios
