@@ -31,5 +31,6 @@ Es un producto dirigido a los habitantes del barrio florencia que desean  [obten
 ## Validación con usuarios
 
 
-# Mapa de historia de usuarios
+##  Mapa de historia de usuarios
+![](https://github.com/EQUIPO4ppi/equipo04_fbm_ppi2020/blob/master/mapah.PNG)
 
