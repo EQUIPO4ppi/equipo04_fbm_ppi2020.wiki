@@ -45,3 +45,5 @@ Es un producto dirigido a los habitantes del barrio Florencia que desean  obtene
 ## Prototipo de baja fidelidad 
 
 https://marvelapp.com/prototype/120id4ae/screen/70322157
+
+## Validación con usuario 2
