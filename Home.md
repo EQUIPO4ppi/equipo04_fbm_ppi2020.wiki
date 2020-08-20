@@ -46,6 +46,10 @@ Es un producto dirigido a los habitantes del barrio Florencia que desean  obtene
 
 https://marvelapp.com/prototype/120id4ae/screen/70322157
 
+
+## Flujo de tareas
+![](https://github.com/EQUIPO4ppi/equipo04_fbm_ppi2020/blob/master/flujo1.PNG)
+![](https://github.com/EQUIPO4ppi/equipo04_fbm_ppi2020/blob/master/flujo2.PNG)
 ## Validación con usuario 2
 ![](https://github.com/EQUIPO4ppi/equipo04_fbm_ppi2020/blob/master/Val21.jpg)
 ![](https://github.com/EQUIPO4ppi/equipo04_fbm_ppi2020/blob/master/Val22.jpg)
