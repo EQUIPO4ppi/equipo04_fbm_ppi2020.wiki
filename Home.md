@@ -42,7 +42,7 @@ Es un producto dirigido a los habitantes del barrio Florencia que desean  obtene
 ##  Mapa de historia de usuarios
 ![](https://github.com/EQUIPO4ppi/equipo04_fbm_ppi2020/blob/master/mapah.PNG)
 
-## Prototipo de mediana fidelidad 
+## Prototipo de alta fidelidad 
 
 https://marvelapp.com/prototype/120id4ae/screen/70322157
 
