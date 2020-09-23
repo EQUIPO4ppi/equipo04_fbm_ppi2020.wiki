@@ -56,6 +56,3 @@ https://marvelapp.com/prototype/120id4ae/screen/70322157
 ![](https://github.com/EQUIPO4ppi/equipo04_fbm_ppi2020/blob/master/Val21.jpg)
 ![](https://github.com/EQUIPO4ppi/equipo04_fbm_ppi2020/blob/master/Val22.jpg)
 
-## Validación con usuarios 3
-![](https://github.com/EQUIPO4ppi/equipo04_fbm_ppi2020/blob/master/Val11.jpg)
-![](https://github.com/EQUIPO4ppi/equipo04_fbm_ppi2020/blob/master/Val2.jpg)
