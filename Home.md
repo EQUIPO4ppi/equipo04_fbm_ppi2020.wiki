@@ -41,7 +41,7 @@ Es un producto dirigido a los habitantes del barrio Florencia que desean  obtene
 ![](https://github.com/EQUIPO4ppi/equipo04_fbm_ppi2020/blob/master/historia%20de%20usuario%20v4%203.png)
 
 ##  Mapa de historia de usuarios
-![](https://github.com/EQUIPO4ppi/equipo04_fbm_ppi2020/blob/master/mapah.PNG)
+![](https://github.com/EQUIPO4ppi/equipo04_fbm_ppi2020/blob/master/mapa%20de%20historia%20de%20usuarios.png)
 
 ## Prototipo de alta fidelidad 
 
