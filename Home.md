@@ -60,5 +60,3 @@ https://marvelapp.com/prototype/120id4ae/screen/70322157
 ## Modelo entidad-relación
 ![](https://github.com/EQUIPO4ppi/equipo04_fbm_ppi2020/blob/master/Diagrama%20equipo%204%20ppi%20(1).png)
 
-## Modelo relacional
-![](https://github.com/EQUIPO4ppi/equipo04_fbm_ppi2020/blob/master/Modelo%20relacional%20Equipo%20PPI%204%20(2).png)
