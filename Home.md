@@ -57,3 +57,5 @@ https://marvelapp.com/prototype/120id4ae/screen/70322157
 ![](https://github.com/EQUIPO4ppi/equipo04_fbm_ppi2020/blob/master/Val21.jpg)
 ![](https://github.com/EQUIPO4ppi/equipo04_fbm_ppi2020/blob/master/Val22.jpg)
 
+## Modelo entidad-relación
+![](https://github.com/EQUIPO4ppi/equipo04_fbm_ppi2020/blob/master/Diagrama%20equipo%204%20ppi%20(1).png)
