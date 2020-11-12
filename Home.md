@@ -60,3 +60,9 @@ https://marvelapp.com/prototype/120id4ae/screen/70322157
 ## Modelo entidad-relación
 ![](https://github.com/EQUIPO4ppi/equipo04_fbm_ppi2020/blob/master/imagenes/Diagrama%20entidad%20relaci%C3%B3n.png)
 
+## Definición de servicios Backend
+
+![](https://github.com/EQUIPO4ppi/equipo04_fbm_ppi2020/blob/master/imagenes/servicio1.PNG)
+![](https://github.com/EQUIPO4ppi/equipo04_fbm_ppi2020/blob/master/imagenes/servicio2.PNG)
+![](https://github.com/EQUIPO4ppi/equipo04_fbm_ppi2020/blob/master/imagenes/servicio3.PNG)
+![](https://github.com/EQUIPO4ppi/equipo04_fbm_ppi2020/blob/master/imagenes/servicio4.PNG)
