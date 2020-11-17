@@ -69,6 +69,9 @@ https://marvelapp.com/prototype/120id4ae/screen/70322157
 
 
 ## Base de datos en MYSQL
+Tabla de calificación
 ![](https://github.com/EQUIPO4ppi/equipo04_fbm_ppi2020/blob/master/imagenes/datos1.PNG)
+Tabla de eventos
 ![](https://github.com/EQUIPO4ppi/equipo04_fbm_ppi2020/blob/master/imagenes/datos2.PNG)
+Tabla de usuarios
 ![](https://github.com/EQUIPO4ppi/equipo04_fbm_ppi2020/blob/master/imagenes/datos3.PNG)
