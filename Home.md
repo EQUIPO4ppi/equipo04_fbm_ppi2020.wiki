@@ -66,3 +66,9 @@ https://marvelapp.com/prototype/120id4ae/screen/70322157
 ![](https://github.com/EQUIPO4ppi/equipo04_fbm_ppi2020/blob/master/imagenes/servicio2.PNG)
 ![](https://github.com/EQUIPO4ppi/equipo04_fbm_ppi2020/blob/master/imagenes/servicio3.PNG)
 ![](https://github.com/EQUIPO4ppi/equipo04_fbm_ppi2020/blob/master/imagenes/servicio4.PNG)
+
+
+## Base de datos en MYSQL
+![](https://github.com/EQUIPO4ppi/equipo04_fbm_ppi2020/blob/master/imagenes/datos1.PNG)
+![](https://github.com/EQUIPO4ppi/equipo04_fbm_ppi2020/blob/master/imagenes/datos2.PNG)
+![](https://github.com/EQUIPO4ppi/equipo04_fbm_ppi2020/blob/master/imagenes/datos3.PNG)
