@@ -76,6 +76,7 @@ Tabla de eventos
 Tabla de usuarios
 ![](https://github.com/EQUIPO4ppi/equipo04_fbm_ppi2020/blob/master/imagenes/datos3.PNG)
 
+
 ## Modelo entidad relación 
 ![](https://github.com/EQUIPO4ppi/equipo04_fbm_ppi2020/blob/master/imagenes/MIBARRIO-Page-3.png)
 
