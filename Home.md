@@ -78,3 +78,8 @@ Tabla de usuarios
 
 ## Modelo entidad relación 
 ![](https://github.com/EQUIPO4ppi/equipo04_fbm_ppi2020/blob/master/imagenes/MIBARRIO-Page-3.png)
+
+## Validación con usuarios 
+![](https://github.com/EQUIPO4ppi/equipo04_fbm_ppi2020/blob/master/imagenes/Val11.jpg)
+![](https://github.com/EQUIPO4ppi/equipo04_fbm_ppi2020/blob/master/imagenes/Val2.jpg)
+
